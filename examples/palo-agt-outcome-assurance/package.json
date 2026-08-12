@@ -1,0 +1,17 @@
+{
+  "name": "palo-agt-outcome-assurance-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable community example connecting PALO outcome assurance to AGT ACS pre-tool-call enforcement.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node run-demo.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "agent-control-specification": "0.3.1-beta.0"
+  }
+}

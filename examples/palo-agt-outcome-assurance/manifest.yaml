@@ -1,0 +1,26 @@
+# cspell:ignore palo
+agent_control_specification_version: 0.3.1-beta
+metadata:
+  name: palo_agt_outcome_assurance_example
+  version: "0.1.0"
+extends: []
+policies:
+  palo_bound_approval:
+    type: custom
+    adapter: palo_bound_approval
+intervention_points:
+  pre_tool_call:
+    policy_target: $.tool_call.args
+    policy_target_kind: tool_args
+    tool_name_from: $.tool_call.name
+    policy:
+      id: palo_bound_approval
+tools:
+  catalog_update:
+    type: Tool
+    id: catalog_update
+    clearance: internal
+    security_labels:
+      - catalog_write
+      - consequential_action
+annotators: {}
